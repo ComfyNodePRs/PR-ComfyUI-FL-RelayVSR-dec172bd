@@ -1,0 +1,25 @@
+[project]
+name = "ComfyUI-FL-RelayVSR"
+description = "RelayVSR 4x real-world video super-resolution for ComfyUI, with automatic checkpoint download"
+version = "1.0.0"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+dependencies = [
+    "diffusers>=0.37.1",
+    "accelerate>=1.0",
+    "einops>=0.8",
+    "safetensors>=0.6",
+    "huggingface_hub",
+]
+classifiers = [
+    "Environment :: GPU :: NVIDIA CUDA",
+]
+
+[project.urls]
+Repository = "https://github.com/filliptm/ComfyUI-FL-RelayVSR"
+"Bug Tracker" = "https://github.com/filliptm/ComfyUI-FL-RelayVSR/issues"
+
+[tool.comfy]
+PublisherId = "machinedelusions"
+DisplayName = "ComfyUI-FL-RelayVSR"
+Icon = "https://avatars.githubusercontent.com/u/55672949"
